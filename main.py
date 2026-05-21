@@ -4,9 +4,9 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 
 
-train = pd.read_csv("data/train.csv")
-test = pd.read_csv("data/test.csv")
-sample_submission = pd.read_csv("data/sample_submission.csv")
+train = pd.read_csv("train.csv")
+test = pd.read_csv("test.csv")
+sample_submission = pd.read_csv("sample_submission.csv")
 
 
 if __name__ == '__main__':
